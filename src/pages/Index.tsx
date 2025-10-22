@@ -7,7 +7,7 @@ import { FadeInMessage } from "@/components/FadeInMessage";
 import { MusicToggle } from "@/components/MusicToggle";
 
 const Index = () => {
-  const [stage, setStage] = useState<"carousel" | "video" | "message">("carousel");
+  const [stage, setStage] = useState<"carousel" | "message">("carousel");
 
   // Your personal Bhaitika photos
   const images = [
@@ -49,19 +49,12 @@ const Index = () => {
           {stage === "carousel" && (
             <ImageCarousel
               images={images}
-              onComplete={() => setStage("video")}
-            />
-          )}
-
-          {stage === "video" && (
-            <VideoPlayer
-              videoUrl={videoUrl}
-              onEnded={() => setStage("message")}
+              onComplete={() => setStage("message")}
             />
           )}
 
           {stage === "message" && (
-            <FadeInMessage message="Soon to be in the good old days…" />
+            <FadeInMessage message="Happy Bhaitika! Hope to be together next time for this occasion. Love from your brother ❤️" />
           )}
         </motion.div>
 
