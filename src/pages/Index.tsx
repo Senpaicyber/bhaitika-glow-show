@@ -9,11 +9,15 @@ import { MusicToggle } from "@/components/MusicToggle";
 const Index = () => {
   const [stage, setStage] = useState<"carousel" | "video" | "message">("carousel");
 
-  // Placeholder images - Users can easily replace these
+  // Your personal Bhaitika photos
   const images = [
-    "https://images.unsplash.com/photo-1511895426328-dc8714191300?w=800&h=600&fit=crop",
-    "https://images.unsplash.com/photo-1513151233558-d860c5398176?w=800&h=600&fit=crop",
-    "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&h=600&fit=crop",
+    "/brother.JPG",
+    "/child.JPG",
+    "/couple.JPG",
+    "/famliy.JPG",
+    "/IMG_3395.JPG",
+    "/old.jpg",
+    "/proud.jpg",
   ];
 
   // Placeholder video URL - Users can replace with their own
